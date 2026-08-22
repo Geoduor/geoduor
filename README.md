@@ -47,7 +47,7 @@
 - 📊 **[AgriPride Insights](https://github.com/Geoduor/agripride-insights)**
   *AI-powered agricultural management concept with an ethical architecture dossier (Kenya Data Protection Act–aligned), agent workflow diagrams, and a live executive dashboard wired to n8n.*
 
-- 🏑 **Kenya Hockey Union Live**
+- 🏑 **[Kenya Hockey Union Live](https://khu-live-app.vercel.app/)**
   *Broadcast-quality live scores app for the Kenya Hockey Union — real 2025/26 season fixtures and standings in a dark, React-built UI.*
 
 - ⚙️ **GitHub Webhook Verifier**
