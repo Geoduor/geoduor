@@ -1,6 +1,5 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=30&pause=1000&color=0CF709&background=8A1A1A00&center=true&vCenter=true&width=1000&height=60&lines=Hello+%2B+I+Am+Geofry+Oduor;Mechanical+Engineer+%2B+AI%2FSoftware+Developer;Building+for+Farmers%2C+Fans%2C+and+the+Field)](https://git.io/typing-svg)
 
-### I am a Mechanical Engineering student turned AI & Full-Stack builder — engineering intelligent systems for agriculture, sport, and everyday problems.
 
 [![Portfolio](https://img.shields.io/badge/🌐_Visit_My_Portfolio-000000?style=for-the-badge&logoColor=white)](https://geotech-portfolio.vercel.app/)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/)
