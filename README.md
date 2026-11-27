@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=30&pause=1000&color=0CF709&background=8A1A1A00&center=true&vCenter=true&width=1000&height=60&lines=Hello+%2B+I+Am+Geofry+Oduor;Mechanical+Engineer+%2B+AI%2FSoftware+Developer;Building+for+Farmers%2C+Fans%2C+and+the+Field)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=30&pause=1000&color=0CF709&background=8A1A1A00&center=true&vCenter=true&width=1000&height=60&lines=Hello+%2B+I+Am+Geofry+Oduor;AI%2FSoftware+Developer;Building+for+Farmers%2C+Fans%2C+and+the+Field)](https://git.io/typing-svg)
 
 
 [![Portfolio](https://img.shields.io/badge/🌐_Visit_My_Portfolio-000000?style=for-the-badge&logoColor=white)](https://geotech-portfolio.vercel.app/)
